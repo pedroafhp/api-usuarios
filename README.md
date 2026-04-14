@@ -1,10 +1,10 @@
-# ?? API de Gerenciamento de Produtos
+# API de Gerenciamento de Produtos
 
-Esta é uma API RESTful desenvolvida em **Laravel 11** para um sistema de agendamento/estoque. O projeto foca em fornecer uma estrutura sólida para o gerenciamento de produtos, utilizando as melhores práticas do framework.
+Esta Ã© uma API RESTful desenvolvida em **Laravel 11** para um sistema de agendamento/estoque. O projeto foca em fornecer uma estrutura sÃ³lida para o gerenciamento de produtos, utilizando as melhores prÃ¡ticas do framework.
 
 ---
 
-## ??? Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 * **Framework:** [Laravel 11](https://laravel.com/)
 * **Linguagem:** PHP 8.2+
 * **Banco de Dados:** MySQL
@@ -13,29 +13,29 @@ Esta é uma API RESTful desenvolvida em **Laravel 11** para um sistema de agendam
 
 ---
 
-## ?? Funcionalidades Implementadas
+## Funcionalidades Implementadas
 - [x] **Listagem de Produtos:** Retorno de dados em formato JSON via endpoint API.
 - [x] **Migrations:** Estrutura de banco de dados versionada.
-- [x] **Eloquent ORM:** Manipulação eficiente de dados.
-- [x] **API Resource:** Padronização das respostas da API.
+- [x] **Eloquent ORM:** ManipulaÃ§Ã£o eficiente de dados.
+- [x] **API Resource:** PadronizaÃ§Ã£o das respostas da API.
 
 ---
 
-## ?? Como Configurar o Projeto Localmente
+## Como Configurar o Projeto Localmente
 
-Siga os passos abaixo para rodar a aplicação na sua máquina:
+Siga os passos abaixo para rodar a aplicaÃ§Ã£o na sua mÃ¡quina:
 
-1. **Clone o repositório:**
+1. **Clone o repositÃ³rio:**
    ```bash
    git clone [https://github.com/SEU_USUARIO/api-usuarios.git](https://github.com/SEU_USUARIO/api-usuarios.git)
 
-2. Instale as dependências (Composer):Bashcomposer install
+2. Instale as dependÃªncias (Composer):Bashcomposer install
 
 3. Configure o arquivo .env:
 - Copie o arquivo de exemplo: cp .env.example .env
-- Configure sua conexão com o banco de dados MySQL no arquivo .env
+- Configure sua conexÃ£o com o banco de dados MySQL no arquivo .env
 
-4. Gere a chave da aplicação e rode as migrações:Bashphp artisan key:generate
+4. Gere a chave da aplicaÃ§Ã£o e rode as migraÃ§Ãµes:Bashphp artisan key:generate
 php artisan migrate
 
 5. Inicie o servidor: Bash php artisan serve
@@ -44,7 +44,7 @@ php artisan migrate
 
 Endpoints Principais:
 
-Método - GET | Endpoint - api/products | Descrição - Retorna a lista de produtos cadastrados
+MÃ©todo - GET | Endpoint - api/products | DescriÃ§Ã£o - Retorna a lista de produtos cadastrados
 
 Autor:
 Pedro H. Felix de Almeida Desenvolvedor PHP | Laravel | C# | .NET | Python | Cybersecurity
